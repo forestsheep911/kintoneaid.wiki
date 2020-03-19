@@ -540,7 +540,7 @@ mac canary 开发模式导入 日报app上comment没有被记录
 - gaia-argoui-app-breadcrumb-item
 - gaia-argoui-app-breadcrumb-link
 
-我看他们基本是同时出现同时消失，所以用哪个目前来看都一样。除非以后找到特例。
+用item会有5个，用link会有3个。多出的那个是portal名和记录的数字。所以应该用link可以少判断2个。
 
 现在的问题是，有三个地方会用到，其中列表我是不想要的，其他的space名和app名是我想要的
 区分它们看来只有用href里的内容了。格式区别大致如下：
